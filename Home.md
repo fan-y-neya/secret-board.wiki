@@ -8,7 +8,9 @@ Welcome to the secret-board wiki!
 
 # 使用言語
 * Node.js
+* JSON
 
 # ツール・ライブラリ類
 * Bootstrap
 * jade
+* node_modules
