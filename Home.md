@@ -15,3 +15,6 @@ Welcome to the secret-board wiki!
 * Bootstrap
 * jade
 * node_modules
+
+# DB
+* postgress
